@@ -26,10 +26,9 @@ tcp_mux = true
 max_pool_count = 10
 subdomain_host = 
 ```
-* 初始化容器
-`
-docker run -d --name frp-server -p 7700:7700 -p 80:80 -p 7500:7500 -p 443:443 -v /home/docker/frps/conf:/conf --restart=always cloverzrg/frps-docker
-`
+* 容器创建
+
+`docker run -d --name frp-server -p 7700:7700 -p 80:80 -p 7500:7500 -p 443:443 -v /home/docker/frps/conf:/conf --restart=always cloverzrg/frps-docker`
 
 
 
