@@ -5,6 +5,8 @@ Frp 是一个高性能的反向代理应用，可以帮助您轻松地进行内�
 `docker image pull cloverzrg/frps-docker`
 
 * 新建配置目录
+
 `mkdir -p /home/docker/frps/conf`
+
 `cd /home/docker/frps/conf/`
 
